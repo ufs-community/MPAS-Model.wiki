@@ -9,7 +9,7 @@ NOTE:  In the documentation below, the string `xxxx` is a wildcard place holder 
 
 ## I.  Creating static orographic data file for your mesh — `xxxx.ugwp_oro_data.nc`
 
-1)  Make sure you have the file `xxxx.grid.nc`in your directory.  This file contains the necessary cell lat/lon and cell area data.
+1)  Make sure you have the file `xxxx.grid.nc` in your directory.  This file contains the necessary cell lat/lon and cell area data.
 
 2)  Configure the `streams.init_atmosphere` file as follows:
 
