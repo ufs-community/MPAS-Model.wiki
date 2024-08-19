@@ -66,5 +66,6 @@ Note that the execution of `init_atmosphere_model` in step 4 creates the `xxxx.s
 4)  Run `atmosphere_model`.
 
 
+&nbsp;
 
-Instructions provided by Mike Toy, NOAA GSL
+<sub>Instructions provided by Mike Toy, NOAA GSL</sub>
