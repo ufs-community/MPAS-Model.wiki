@@ -1,4 +1,4 @@
-# A collection of tested environments where MPAS and associated scripts has been built and run
+# A collection of tested environments where MPAS and associated scripts have been built and run
 
 ## Jet
 
