@@ -42,7 +42,13 @@ Note that the execution of `init_atmosphere_model` in step 4 creates the `xxxx.s
     config_native_gwd_gsl_static = true
 ```
 
-4)  Run `init_atmosphere_model`.  Check that the file `xxxx.ugwp_oro_data.nc` file was created.
+4)  If working on Jet, link the following two directories under your ‘WPS_GEOG’ directory:
+```
+/lfs5/BMC/rtwbl/mtoy/git_local/MPAS-Model/WPS_GEOG_mdt/topo_ugwp_2.5m
+/lfs5/BMC/rtwbl/mtoy/git_local/MPAS-Model/WPS_GEOG_mdt/topo_ugwp_30s
+```
+
+5) Run `init_atmosphere_model`.  Check that the file `xxxx.ugwp_oro_data.nc` file was created.
 
 
 
