@@ -28,7 +28,8 @@ NOTE:  In the documentation below, the string `xxxx` is a wildcard place holder 
 <immutable_stream name="ugwp_oro_data"
                   type="output"
                   filename_template="xxxx.ugwp_oro_data.nc"
-                  output_interval="initial_only" />
+                  output_interval="initial_only"
+                  packages="gwd_gsl_stage_out" />
 ```
 
 Note that the execution of `init_atmosphere_model` in step 4 creates the `xxxx.static.nc` file as well as the `xxxx.ugwp_oro_data.nc`.  If you already have the `xxxx.static.nc` file, save it somewhere and replace the newly created `static` file with it if desired.
@@ -61,8 +62,9 @@ Note that the execution of `init_atmosphere_model` in step 4 creates the `xxxx.s
 ```
 <immutable_stream name="ugwp_oro_data_in"
                   type="input"
-                  filename_template="x1.10242.ugwp_oro_data.nc"
-                  input_interval="initial_only" />
+                  filename_template="xxxx.ugwp_oro_data.nc"
+                  input_interval="initial_only" 
+                  packages="ugwp_orog_stream" />
 ```
 
 3)  In the `namelist.atmosphere` file, include the following line in the `&physics` section of the namelist:
