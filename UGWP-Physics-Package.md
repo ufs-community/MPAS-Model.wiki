@@ -32,7 +32,7 @@ NOTE:  In the documentation below, the string `xxxx` is a wildcard place holder 
                   packages="gwd_gsl_stage_out" />
 ```
 
-Note that the execution of `init_atmosphere_model` in step 4 creates the `xxxx.static.nc` file as well as the `xxxx.ugwp_oro_data.nc`.  If you already have the `xxxx.static.nc` file, save it somewhere and replace the newly created `static` file with it if desired.
+Note that the execution of `init_atmosphere_model` in step 5 creates the `xxxx.static.nc` file as well as the `xxxx.ugwp_oro_data.nc`.  If you already have the `xxxx.static.nc` file, save it somewhere and replace the newly created `static` file with it if desired.
 
 3)  In the `namelist.init_atmosphere` file, you'll need:
 
