@@ -17,6 +17,23 @@ setenv NETCDFF $netcdf_fortran_ROOT
 make ifort CORE=atmosphere
 ```
 
+non-spack-stack Intel environment for MPAS:
+
+```
+module load gnu
+module load intel/2023.2.0
+module load impi/2023.2.0
+module load pnetcdf/1.12.3
+export PNETCDF=/apps/pnetcdf/1.12.3/intel_2023.2.0-impi/
+
+git clone https://github.com/NOAA-GSL/MPAS-Model.git
+git submodule update --init --recursive
+
+make -j4 intel-mpi CORE=init_atmosphere
+make clean CORE=atmosphere
+make -j4 intel-mpi CORE=atmosphere
+```
+
 spack-stack based environment for MPAS-Limited-Area script (Barlage)
 
 ```
@@ -31,6 +48,41 @@ module load stack-intel/2021.5.0  stack-intel-oneapi-mpi/2021.5.1 py-netcdf4/1.5
 
 
 ## Hera
+
+non-spack-stack Intel environment for MPAS:
+
+```
+module load gnu
+module load intel/2023.2.0
+module load impi/2023.2.0
+module load pnetcdf/1.12.3
+export PNETCDF=/apps/pnetcdf/1.12.3/intel_2023.2.0-impi/
+
+git clone https://github.com/NOAA-GSL/MPAS-Model.git
+git submodule update --init --recursive
+
+make -j4 intel-mpi CORE=init_atmosphere
+make clean CORE=atmosphere
+make -j4 intel-mpi CORE=atmosphere
+```
+
+## Ursa
+
+non-spack-stack Intel (non-LLVM) environment for MPAS:
+
+```
+module load intel-oneapi-compilers/2023.2.0
+module load intel-oneapi-mpi/2021.13.1
+module load parallel-netcdf/1.12.3
+export PNETCDF=$PARALLEL_NETCDF_ROOT
+
+git clone https://github.com/NOAA-GSL/MPAS-Model.git
+git submodule update --init --recursive
+
+make -j4 intel-mpi CORE=init_atmosphere
+make clean CORE=atmosphere
+make -j4 intel-mpi CORE=atmosphere
+```
 
 ## Hercules
 
