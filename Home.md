@@ -11,7 +11,9 @@ Our general development philosophy is as follows:
 
 ### Code Versioning
 
-We version our code in the format a.b(.c)-d.e, where a.b(.c) refers to the release at the top of the MPAS-Dev/MPAS-Model 'master' branch (v8.2.2 at the time of this writing in May 2025) and d.e refers to the internal version. 'd' is the major increment and is reserved for major new code functionality, whereas 'e' is the minor increment and is used for smaller, more iterative changes. Each new merged PR increments at least the minor increment. Incrementing the major increment resets the smaller increment, and updating the base version from MPAS-Dev/MPAS-Model resets both major and minor increments. The code version is applied in three locations: README.md, src/core_atmosphere/Registry.xml, and src/core_init_atmosphere/Registry.xml. Incrementing the code version is the last commit made to a PR; you should not increment your version number until your PR has completed review and is otherwise ready to merge.
+We version our code in the format a.b(.c)-d.e, where a.b(.c) refers to the release at the top of the MPAS-Dev/MPAS-Model 'master' branch and d.e refers to the internal version. 'd' is the major increment and is reserved for major new code functionality, whereas 'e' is the minor increment and is used for smaller, more iterative changes. Each new merged PR increments at least the minor increment. Incrementing the major increment resets the smaller increment. Updating to a new major release from MPAS-Dev/MPAS-Model (e.g., from 8.2.x to 8.3) resets both major and minor increments. Our versioning history is available [elsewhere on this Wiki](https://github.com/ufs-community/MPAS-Model/wiki/GSL-UFS%E2%80%90Community-Version-History).
 
-**Questions?**
+The code version is applied in three locations: README.md, src/core_atmosphere/Registry.xml, and src/core_init_atmosphere/Registry.xml. Incrementing the code version is the last commit made to a PR; you should not increment your version number until your PR has completed review and is otherwise ready to merge.
+
+### Questions?
 Please don't hesitate to reach out to us with any questions, comments, or concerns that you may have. Thank you for your assistance and contributions!
