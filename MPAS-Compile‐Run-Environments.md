@@ -1,5 +1,3 @@
-## A collection of tested environments where MPAS and associated scripts have been built and run
-
 **Jump to**: NOAA RDHPCS <a href="#jet">jet</a>, <a href="#hera">hera</a>, and <a href="#ursa">ursa</a>; NOAA MSU-HPC <a href="#hercules">hercules</a>; NSF NCAR <a href="#derecho">derecho</a>.
 
 ### <a name="jet">Jet</a>
