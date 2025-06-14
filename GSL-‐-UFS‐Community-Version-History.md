@@ -1,5 +1,3 @@
-# GSL/UFS-Community Version History
-
 **Note**: This version history only extends back to this repository's merge on October 28, 2024 with the MPAS-Dev/MPAS-Model v8.2.2 release. Changes from the MPAS-Dev/MPAS-Model version prior to then are not captured here; please review the PR history for details.
 
 <google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
