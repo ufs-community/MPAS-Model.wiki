@@ -112,7 +112,8 @@ module load stack-gcc/12.2.0 stack-mvapich2/2.3.7 py-netcdf4/1.5.8
 ./create_region conus.120km.pts ../data/120km/grid/x1.40962.grid.nc
 ```
 
-### <a name="derecho">NSF NCAR's derecho</a> (courtesy Will Mayfield, NSF NCAR RAL/DTC)
+### <a name="derecho">derecho</a>
+(courtesy Will Mayfield, NSF NCAR RAL/DTC)
 
 ```
 module load ncarenv/23.06                                                                                  
