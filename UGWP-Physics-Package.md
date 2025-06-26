@@ -1,6 +1,6 @@
 # How to use the UGWP physics package in MPAS
 
-The Unified Gravity Wave Physics (UGWP) scheme is adapted from the CCPP library.  A description of the scheme can be found [here](https://dtcenter.ucar.edu/GMTB/v7.0.0p/sci_doc/ugwpv1_gsldrag.html)
+The Unified Gravity Wave Physics (UGWP) scheme is adapted from the CCPP library.  A description of the scheme can be found in a [NOAA Tech Note](https://doi.org/10.25923/v2kx-8e10).
 
 
 NOTE:  In the documentation below, the string `xxxx` is a wildcard place holder for the designation of your mesh, e.g., `x1.10242` for the 240km uniform global mesh, or `hrrrv5_mpas` for a regional mesh.
@@ -71,7 +71,22 @@ Note that the execution of `init_atmosphere_model` in step 5 creates the `xxxx.s
 
 `config_gwdo_scheme = 'bl_ugwp_gwdo'`
 
-4)  Run `atmosphere_model`.
+4.  Running optional non-stationary gravity wave drag (NGW) scheme:  For global runs with a model top height exceeding ~50km, you may want to run the non-stationary gravity wave drag scheme.  By default it is turned off, but it can be activated by setting &physics namelist option:
+
+`config_ngw_scheme = true`
+
+The optional &physics namelist option 'config_knob_ugwp_tauamp' is a "tuning" knob that determines the strength of the parameterized non-stationary gravity wave momentum flux (Pa) emitted at the launch level of 250hPa. It is mesh-size-dependent. The recommended settings are as follows:
+
+* 3-km mesh — 0.13e-3 Pa
+* 13-km mesh — 0.5e-3
+* 26-km mesh — 0.8e-3
+* 52-km mesh — 1.5e-3
+* 100-km mesh — 3.e-3
+* 200-km mesh — 6.e-3
+
+Note: You will also need to copy the file 'src/core_atmosphere/physics/physics_wrf/files/ugwp_limb_tau.nc' into your run directory.
+
+5)  Run `atmosphere_model`.
 
 
 &nbsp;
