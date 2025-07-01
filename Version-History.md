@@ -3,6 +3,8 @@
 <google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 PR | Short description | Developer | Version | Commit Hash | Commit Date
 -- | -- | -- | -- | -- | --
+131 | GFL submodule and GF restoration | Li | 8.3.0-1.3 | 6cdb9e6 | 1 July 2025
+143 | Namelist control of LBC vertical velocity | Barlage | 8.3.0-1.2 | 503e9fa | 30 June 2025
 136 | Changes for DA cycling | Smirnova | 8.3.0-1.1 | 1563908 | 27 June 2025
 140 | v8.3 merge | Barlage | 8.3.0-1.0 | 845e283 | 25 June 2025
 138 | v8.2.3 merge | Barlage | 8.2.3-3.12 | e25bd24 | 10 June 2025
