@@ -2,6 +2,7 @@
 
 <google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 PR | Short description | Developer | Version | Commit Hash | Commit Date
+-- | -- | -- | -- | -- | --
 142 | Fix for log write for soil moisture | Ge | 8.3.0-1.5 | 387c517 | 9 July 2025
 130 | Hail size tuning | Jensen | 8.3.0-1.4 | a339125 | 3 July 2025
 131 | GFL submodule and GF restoration | Li | 8.3.0-1.3 | 6cdb9e6 | 1 July 2025
