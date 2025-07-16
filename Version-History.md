@@ -3,6 +3,7 @@
 <google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 PR | Short description | Developer | Version | Commit Hash | Commit Date
 -- | -- | -- | -- | -- | --
+137 | Add variables from restart to da_state stream | Ge | 8.3.0-1.7 | 2b7e859 | 16 July 2025
 141 | Pass build flags from the environment to the Makefile | Ge | 8.3.0-1.6 | 103d40b | 9 July 2025
 142 | Fix for log write for soil moisture | Ge | 8.3.0-1.5 | 387c517 | 9 July 2025
 130 | Hail size tuning | Jensen | 8.3.0-1.4 | a339125 | 3 July 2025
