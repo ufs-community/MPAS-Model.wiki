@@ -11,7 +11,7 @@ Our general development philosophy is as follows:
 
 ### Code Versioning
 
-We version our code in the format a.b(.c)-d.e, where a.b(.c) refers to the release at the top of the MPAS-Dev/MPAS-Model 'master' branch and d.e refers to the internal version. 'd' is the major increment and is reserved for major new code functionality, whereas 'e' is the minor increment and is used for smaller, more iterative changes. Each new merged PR increments at least the minor increment. Incrementing the major increment resets the smaller increment. Updating to a new major release from MPAS-Dev/MPAS-Model (e.g., from 8.2.x to 8.3) resets both major and minor increments. Our versioning history is available [elsewhere on this Wiki](https://github.com/ufs-community/MPAS-Model/wiki/GSL-UFS%E2%80%90Community-Version-History).
+We version our code in the format a.b(.c)-d.e, where a.b(.c) refers to the release at the top of the MPAS-Dev/MPAS-Model 'master' branch and d.e refers to the internal version. 'd' is the major increment and is reserved for major new code functionality, whereas 'e' is the minor increment and is used for smaller, more iterative changes. Each new merged PR increments at least the minor increment. Incrementing the major increment resets the smaller increment. Updating to a new major release from MPAS-Dev/MPAS-Model (e.g., from 8.2.x to 8.3) resets both major and minor increments.
 
 The code version is applied in one location: README.md. The code manager will edit the version number to use prior to merge; you do not need to do this unless otherwise directed. We do also append "-noaa" to the end of the MPAS-Dev--specified version numbers in src/core_atmosphere/Registry.xml, and src/core_init_atmosphere/Registry.xml; you should not need to change these.
 
