@@ -7,6 +7,7 @@ Our general development philosophy is as follows:
 * **Do no harm**. In general, this means that we do not change NCAR-developed/maintained code unless absolutely necessary. We'd love to fix some typos and change some indenting options, too, but doing so adds to the code reconciliation we must do every time we update to the top of their trunk (currently the main MPAS-Dev/MPAS-Model repository).
 * **New functionality should be user-controllable, and off by default**. We love adding new functionality to the model and to our physics parameterizations. We believe that this should be namelist-controllable, with a corresponding entry in the appropriate Registry.xml file, and turned off by default (i.e., users must opt-in to the new functionality). In addition to giving users more control, this also ensures that our regression tests run on each new development do not fail solely because the new option is enabled.
 * **One major change per PR**. In general, we prefer that each PR be limited to a single major change rather than lumping multiple major changes into a single PR. This helps to facilitate its testing in our real-time development forecast systems and expedite its review.
+* **Mimic the NCAR-developed/maintained code structure as closely as possible**. Examples include using spaces rather than tabs for indentation, adopting their naming conventions and code structures, documenting user-selectable options in the namelist entry descriptions in the appropriate Registry.xml file, and more.
 
 ### Code Versioning
 
