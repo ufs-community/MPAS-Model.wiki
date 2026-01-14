@@ -26,7 +26,7 @@ module load impi/2023.2.0
 module load pnetcdf/1.12.3
 export PNETCDF=/apps/pnetcdf/1.12.3/intel_2023.2.0-impi/
 
-git clone https://github.com/NOAA-GSL/MPAS-Model.git
+git clone https://github.com/ufs-community/MPAS-Model.git
 git submodule update --init --recursive
 
 make -j4 intel-mpi CORE=init_atmosphere
@@ -57,7 +57,7 @@ module load impi/2023.2.0
 module load pnetcdf/1.12.3
 export PNETCDF=/apps/pnetcdf/1.12.3/intel_2023.2.0-impi/
 
-git clone https://github.com/NOAA-GSL/MPAS-Model.git
+git clone https://github.com/ufs-community/MPAS-Model.git
 git submodule update --init --recursive
 
 make -j4 intel-mpi CORE=init_atmosphere
@@ -75,7 +75,7 @@ module load intel-oneapi-mpi/2021.13.1
 module load parallel-netcdf/1.12.3
 export PNETCDF=$PARALLEL_NETCDF_ROOT
 
-git clone https://github.com/NOAA-GSL/MPAS-Model.git
+git clone https://github.com/ufs-community/MPAS-Model.git
 git submodule update --init --recursive
 
 make -j4 intel-mpi CORE=init_atmosphere
@@ -124,7 +124,7 @@ module load craype/2.7.20
 module load parallel-netcdf/1.12.3    
 module load netcdf-mpi/4.9.2   
 
-git clone https://github.com/NOAA-GSL/MPAS-Model.git
+git clone https://github.com/ufs-community/MPAS-Model.git
 git submodule update --init --recursive
 
 make -j4 ifort CORE=init_atmosphere
