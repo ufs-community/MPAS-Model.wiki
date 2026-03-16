@@ -15,7 +15,7 @@ We version our code in the format a.b(.c)-d.e, where a.b(.c) refers to the relea
 
 The code version is applied in one location: README.md. The code manager will edit the version number to use prior to merge; you do not need to do this unless otherwise directed. We do also append "-noaa" to the end of the MPAS-Dev--specified version numbers in src/core_atmosphere/Registry.xml, and src/core_init_atmosphere/Registry.xml; you should not need to change these.
 
-### Guidelines on the use of Generative AI (draft)
+### Guidelines on the use of Generative AI
 
 The use of generative AI tools -- i.e., AI agents -- for developing and reviewing code submitted to this repository is allowed. However, all uses of generative AI tools must be documented, including which tool or tools were used, how much of the code (as a percentage of lines written) was written by the generative AI tool, and what other role(s) the generative AI tool played in the development and/or review process. _It is also incumbent upon the developer to critically evaluate what the generative AI tool produced to ensure that it follows the practices outlined above, does not produce overly complex solutions when simpler ones would suffice, and is limited to only what is needed for the new or revised functionality._
 
