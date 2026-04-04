@@ -1,50 +1,4 @@
-**Jump to**: NOAA RDHPCS <a href="#jet">jet</a>, <a href="#hera">hera</a>, and <a href="#ursa">ursa</a>; NOAA MSU-HPC <a href="#hercules">hercules</a>; NSF NCAR <a href="#derecho">derecho</a>.
-
-### <a name="jet">Jet</a>
-
-spack-stack based Intel environment for MPAS:
-
-```
-module use /contrib/spack-stack/spack-stack-1.6.0/envs/unified-env-rocky8/install/modulefiles/Core
-
-module load stack-intel/2021.5.0  stack-intel-oneapi-mpi/2021.5.1 parallelio/2.5.10
-
-setenv PIO $parallelio_ROOT
-setenv PNETCDF $parallel_netcdf_ROOT
-setenv NETCDF $netcdf_c_ROOT
-setenv NETCDFF $netcdf_fortran_ROOT
-
-make ifort CORE=atmosphere
-```
-
-non-spack-stack Intel environment for MPAS:
-
-```
-module load gnu
-module load intel/2023.2.0
-module load impi/2023.2.0
-module load pnetcdf/1.12.3
-export PNETCDF=/apps/pnetcdf/1.12.3/intel_2023.2.0-impi/
-
-git clone https://github.com/ufs-community/MPAS-Model.git
-git submodule update --init --recursive
-
-make -j4 intel-mpi CORE=init_atmosphere
-make clean CORE=atmosphere
-make -j4 intel-mpi CORE=atmosphere
-```
-
-spack-stack based environment for MPAS-Limited-Area script:
-
-```
-git clone --recurse-submodules https://github.com/MPAS-Dev/MPAS-Limited-Area
-
-module use /contrib/spack-stack/spack-stack-1.6.0/envs/unified-env-rocky8/install/modulefiles/Core
-
-module load stack-intel/2021.5.0  stack-intel-oneapi-mpi/2021.5.1 py-netcdf4/1.5.8
-
-./create_region conus.120km.pts ../data/120km/grid/x1.40962.grid.nc
-```
+**Jump to**: NOAA RDHPCS <a href="#hera">hera</a> and <a href="#ursa">ursa</a>; NOAA MSU-HPC <a href="#hercules">hercules</a>; NSF NCAR <a href="#derecho">derecho</a>; <a href="#cmake">Cmake builds</a> for various HPCs.
 
 ### <a name="hera">Hera</a>
 
@@ -133,6 +87,6 @@ make -j4 ifort CORE=atmosphere
 
 ```
 
-### Mac
+### <a name="cmake">Cmake build for various systems</a>:
 
-### Others
+See build.sh in the top-level repository directory. Works for most NOAA RDHPCS, operational, and partner HPCs, NSF NCAR's Derecho, and (less tested) selected cloud providers.
