@@ -43,10 +43,10 @@ Note that the execution of `init_atmosphere_model` in step 5 creates the `xxxx.s
     config_native_gwd_gsl_static = true
 ```
 
-4)  Link or download the required static data to your 'WPS_GEOG' directory. For those outside of NOAA, these are available [from NSF NCAR's MPAS website](https://www2.mmm.ucar.edu/projects/mpas/topo_ugwp.tar.gz). They can also be found as attachments to releases within this repository. If you are working on the NOAA RDHPCS Jet machine, link the following two directories under your ‘WPS_GEOG’ directory:
+4)  Link or download the required static data to your 'WPS_GEOG' directory. For those outside of NOAA, these are available [from NSF NCAR's MPAS website](https://www2.mmm.ucar.edu/projects/mpas/topo_ugwp.tar.gz). They can also be found as attachments to releases within this repository. If you are working on the NOAA RDHPCS Ursa or Hera machines, link the following two directories under your ‘WPS_GEOG’ directory:
 ```
-/lfs5/BMC/rtwbl/mtoy/git_local/MPAS-Model/WPS_GEOG_mdt/topo_ugwp_2.5m
-/lfs5/BMC/rtwbl/mtoy/git_local/MPAS-Model/WPS_GEOG_mdt/topo_ugwp_30s
+/scratch3/BMC/wrfruc/Clark.Evans/mpas_static/topo_ugwp_2.5m
+/scratch3/BMC/wrfruc/Clark.Evans/mpas_static/topo_ugwp_30s
 ```
 
 5) Run `init_atmosphere_model`.  Check that the file `xxxx.ugwp_oro_data.nc` file was created.
@@ -91,4 +91,4 @@ Note: You will also need to copy the file 'src/core_atmosphere/physics/physics_w
 
 &nbsp;
 
-<sub>Instructions provided by Mike Toy, NOAA GSL</sub>
+<sub>Initial instructions provided by Mike Toy, NOAA GSL</sub>
