@@ -35,6 +35,7 @@ The following modules are also needed if compiling with stochastic physics suppo
 module load intel-oneapi-mkl/2024.2.1
 module load netcdf-c
 module load netcdf-fortran
+export STOCHASTIC_PHYSICS=true
 ```
 
 ```
