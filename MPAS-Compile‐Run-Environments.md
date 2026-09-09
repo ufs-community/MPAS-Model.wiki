@@ -28,7 +28,16 @@ module load intel-oneapi-compilers/2023.2.0
 module load intel-oneapi-mpi/2021.13.1
 module load parallel-netcdf/1.12.3
 export PNETCDF=$PARALLEL_NETCDF_ROOT
+```
 
+The following modules are also needed if compiling with stochastic physics support:
+```
+module load intel-oneapi-mkl/2024.2.1
+module load netcdf-c
+module load netcdf-fortran
+```
+
+```
 git clone https://github.com/ufs-community/MPAS-Model.git
 git submodule update --init --recursive
 
